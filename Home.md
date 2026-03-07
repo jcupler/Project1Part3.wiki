@@ -18,3 +18,6 @@ Upload the source files.
 5. Configure index.html redirect
 Our index is in /html/index.html. S3 expects the index on the root level. To fix this, we upload a dummy index.html, and on object upload, we edit the metadata to redirect requests to index.html to /html/index.html
 <img width="1526" height="202" alt="Screenshot 2026-03-07 111404" src="https://github.com/user-attachments/assets/a7269b0b-d3b4-4a8b-b1d9-3c6fa4d42090" />
+6. End result
+<img width="1833" height="1115" alt="image" src="https://github.com/user-attachments/assets/4f2f5bbc-18b3-4223-8227-d65766ec24dc" />
+
