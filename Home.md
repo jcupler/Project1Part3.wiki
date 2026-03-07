@@ -3,6 +3,9 @@ Project 1 part 3 documentation.
 Youtube link:
 
 Website Link: http://project1part3group2026.com.s3-website-us-east-1.amazonaws.com/html/index.html
+Costs: (From https://aws.amazon.com/s3/pricing/)
+$0.023 per GB stored in S3 bucket.
+$0.0004 per web request (visitor accessing website).
 
 Deployment Steps.
 1. Create new bucket to host the website.
