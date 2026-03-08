@@ -1,7 +1,11 @@
 Project 1 part 3 documentation.
+
 Joshua Cupler - vu8062
-Eric Chhun - 
+
+Eric Chhun - ar5618
+
 Joseph Dominguez - dg6578
+
 
 Youtube link:
 
